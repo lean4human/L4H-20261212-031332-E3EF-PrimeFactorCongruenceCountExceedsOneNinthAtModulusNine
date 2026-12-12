@@ -31,11 +31,11 @@
         "locator": "Page eight, Conjecture One dot Two, the greater-than branch specialized to modulus nine with threshold sixty-five. Page one defines the prime-factor count with multiplicity.",
         "path": "README.md",
         "prior_credit": "Sun proposed this bound based on numerical computations. The conjecture gives the threshold for modulus nine. Its statement gives no upper endpoint for the computations for modulus nine.",
-        "revision": "be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
-        "sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3"
+        "revision": "aa58e478204c8e32efb3c954c9aa9bbfb7dfef61",
+        "sha256": "1f98539d3d34eb7a49a65aad4b6575539639e68d6f4377b62fea48f9147b01f3"
       },
       "state": "preparing",
-      "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
+      "target_digest": "8128fdefbca287363839af8aa954cb313b3fed7232b01ed226944664aed9422a"
     }
   }
 }
