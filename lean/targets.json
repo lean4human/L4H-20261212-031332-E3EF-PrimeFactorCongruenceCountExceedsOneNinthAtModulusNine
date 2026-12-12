@@ -24,6 +24,30 @@
           "value": "这个特例检验从六十五起，整数与其按重数计的素因子个数模九同余的计数是否始终严格超过实数截点的九分之一。"
         }
       },
+      "review": {
+        "boundary_cases": "The cutoff begins inclusively at sixty-five and can be fractional. The index one is eligible for the interval, has total prime factor count zero and fails the divisibility condition.",
+        "correspondence": {
+          "conclusion": "The cardinality of the selected indices strictly exceeds one ninth of the real cutoff.",
+          "correspondence": "The finite interval models the positive integers up to the real cutoff. An integer divisibility filter selects its members and the real comparison uses the resulting cardinality.",
+          "definitions": "Pages one and two define the prime factor count with multiplicity. The manuscript spells out the positive-integer counting domain and the value zero at one.",
+          "hypotheses": "The modulus is fixed at nine and the real cutoff is at least sixty-five. The counted indices are positive integers no greater than that cutoff.",
+          "reviewer": "site-review-uhxkLtkQxTph4nkgR9u8Nd3L0z_Xe_0-vIkK3sh45Nk",
+          "scope": "The target is the separately specified modulus-nine component of Conjecture One dot Two, with its own threshold and strict inequality.",
+          "source_statement": "Page eight of Sun’s author version states a strict lower bound for all cutoffs at or above the listed threshold and gives sixty-five for modulus nine."
+        },
+        "dependencies": "The target imports Mathlib for natural floor, finite intervals, prime factors with multiplicity, integer divisibility and the final real order comparison.",
+        "domains": "The cutoff is real, the counted indices are positive naturals, and subtraction and divisibility in the filtering predicate are in the integers.",
+        "evidence": {
+          "audit_sha256": "daea99dd5b54c2da030ab968ef4b773a0c90969bd3a7ce8cdd4328587d08e55f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1ca694a622c29b40c744a133b530aac63b7fcc227abf4a3fe47e47880d72c30a"
+        },
+        "nonvacuity": "The cutoff sixty-five satisfies the hypothesis, and the index twelve satisfies the divisibility test for this cutoff and every larger one.",
+        "preparer": "site-publication-be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
+        "reviewer": "site-review-uhxkLtkQxTph4nkgR9u8Nd3L0z_Xe_0-vIkK3sh45Nk",
+        "source_sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3",
+        "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
+      },
       "source": {
         "authors": [
           "Zhi-Wei Sun"
@@ -34,7 +58,7 @@
         "revision": "be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
         "sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
     }
   }

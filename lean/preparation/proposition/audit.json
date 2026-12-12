@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoint sixty-five is included. For fractional cutoffs the count uses the floor while the bound uses the actual cutoff.",
+      "clause": "real-cutoff",
+      "conclusion": "Each admissible real cutoff must satisfy the strict comparison in the same proposition.",
+      "definitions": "The threshold of sixty-five is the value assigned to modulus nine in the original threshold table.",
+      "dependencies": "The quantifier and lower bound use the real-number type, order and numerals supplied by Mathlib.",
+      "hypotheses": "The comparison applies under the inclusive lower bound of sixty-five, with no upper restriction on the cutoff.",
+      "nonvacuity": "Sixty-five is an admissible real cutoff, and admissible cutoffs are unbounded above.",
+      "quantifiers": "The proposition is quantified over every real cutoff. The Lean binder ranges over the real numbers.",
+      "scope_and_credit": "The author assigns the threshold explicitly in the modulus-nine component of his page-eight conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One and any integer equal to the cutoff are eligible indices. At fractional cutoffs the largest eligible index is the floor.",
+      "clause": "positive-integer-range",
+      "conclusion": "The interval supplies precisely the finite set of candidate indices on which the congruence filter acts.",
+      "definitions": "The closed natural-number interval starts at one and ends at the natural floor of the real cutoff.",
+      "dependencies": "Mathlib provides the natural floor and finite closed interval, and membership uses inclusive endpoints.",
+      "hypotheses": "The lower bound on the real cutoff makes its natural floor agree with the ordinary nonnegative integer floor.",
+      "nonvacuity": "At the first admissible cutoff the interval contains every natural number from one through sixty-five.",
+      "quantifiers": "For each admissible real cutoff the indices range over every positive integer at most that cutoff.",
+      "scope_and_credit": "The manuscript uses a positive natural index to make explicit the summation domain used in Sun’s conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty prime factorization gives zero at one. Repeated prime factors contribute once per occurrence.",
+      "clause": "prime-factor-multiplicity",
+      "conclusion": "The filter uses the total multiplicity as the integer subtrahend in the difference tested for divisibility.",
+      "definitions": "The arithmetic function cardFactors counts prime factors with multiplicity. Its value at one is zero.",
+      "dependencies": "The definition uses Mathlib’s arithmetic function for the cardinality of the multiset of prime factors.",
+      "hypotheses": "The index is a positive natural number supplied by the interval. Its prime factor count is cast to the integers for subtraction.",
+      "nonvacuity": "For example twelve has three prime factors counted with multiplicity, since its factorization contains two copies of two and one three.",
+      "quantifiers": "The definition is used for each positive integer index in the interval at every admissible real cutoff.",
+      "scope_and_credit": "Pages one and two of Sun’s paper distinguish the total prime factor count from the count of distinct prime factors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the difference is one, so it is excluded. At index twelve the difference is nine, so it is included.",
+      "clause": "integer-divisibility",
+      "conclusion": "The filter retains exactly the indices whose integer difference is divisible by nine.",
+      "definitions": "The modulus is nine and the tested integer is the index minus its total prime factor count.",
+      "dependencies": "The filter relies on Mathlib’s integer divisibility decision procedure and the arithmetic function on natural numbers.",
+      "hypotheses": "The index and its multiplicity count are cast to integers separately before subtraction, as required by the integer divisibility condition.",
+      "nonvacuity": "Twelve lies below the least admissible cutoff and passes the divisibility test, so the filtered set can contain qualifying indices.",
+      "quantifiers": "At each admissible cutoff the divisibility predicate is tested on every index of the finite interval.",
+      "scope_and_credit": "The divisor and the order of the difference are the ones in the page-eight conjecture after fixing modulus nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality with the bound fails the assertion. At fractional cutoffs only the count uses the floor, and the right-hand bound remains real.",
+      "clause": "strict-count-bound",
+      "conclusion": "Writing the real bound on the left of a strict less-than relation is the original strict greater-than assertion for the count.",
+      "definitions": "The cardinality is the number of indices retained by the divisibility filter and is coerced into the real numbers.",
+      "dependencies": "Mathlib supplies the finite cardinality, coercion of that cardinality to the reals and real division and order.",
+      "hypotheses": "The bound is the real cutoff divided by nine, with the real cutoff constrained only by its inclusive lower endpoint.",
+      "nonvacuity": "The comparison is made at the endpoint and throughout the unbounded admissible real domain.",
+      "quantifiers": "The comparison is asserted at every real cutoff covered by the universal threshold clause.",
+      "scope_and_credit": "The greater-than branch is Sun’s own claim for modulus nine. The manuscript retains the direction of the original conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1ca694a622c29b40c744a133b530aac63b7fcc227abf4a3fe47e47880d72c30a",
+  "repository": "lean4human/L4H-20261212-031332-E3EF-PrimeFactorCongruenceCountExceedsOneNinthAtModulusNine",
+  "reviewer_operation": "site-review-uhxkLtkQxTph4nkgR9u8Nd3L0z_Xe_0-vIkK3sh45Nk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The modulus list, greater-than branch and threshold table in Conjecture One dot Two on page eight fix the entire claim for modulus nine. The multiplicity definition on pages one and two and the positive-integer domain give the precise finite count, including the zero multiplicity at one. The five clauses cover the real quantifier and endpoint, the finite positive-integer range, the multiplicity function, the integer filter and the strict real bound. The fixed modulus and its listed threshold make this component an independently decidable part of Sun’s original question.",
+  "source_digest": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3",
+  "target_id": "proposition"
+}
