@@ -24,6 +24,30 @@
           "value": "这个特例检验从六十五起，整数与其按重数计的素因子个数模九同余的计数是否始终严格超过实数截点的九分之一。"
         }
       },
+      "review": {
+        "boundary_cases": "The cutoff sixty-five is included. At a fractional cutoff the interval ends at its floor and the comparison uses the actual cutoff. The interval includes one, whose zero prime factor count makes the difference one, so the filter excludes it.",
+        "correspondence": {
+          "conclusion": "The count of indices congruent to their prime factor counts modulo nine strictly exceeds one ninth of the real cutoff.",
+          "correspondence": "The natural floor provides the last candidate index, and the closed natural interval starts at one. The natural-valued prime factor count is converted to an integer for the congruence test, and the resulting cardinality is converted to a real for comparison.",
+          "definitions": "Sun’s first page defines the total prime factor count with multiplicity. The manuscript makes the positive counting domain explicit and gives the empty prime factorization of one count zero.",
+          "hypotheses": "The cutoff is a real number at least sixty-five. The modulus is fixed at nine, and the candidate indices are positive integers bounded by that cutoff.",
+          "reviewer": "site-review-q6HYPxaicsIFEhhFzWCJGMLUNSSs6khv6cshfIpaqyc",
+          "scope": "The threshold table in Conjecture One point Two explicitly specifies this modulus-nine assertion. The conjuncts with other fixed moduli and the nearby eventual and sign-change questions have their own source coordinates.",
+          "source_statement": "On page eight of his thirteenth arXiv version, Sun gives a strict excess for every cutoff at or above the listed threshold and explicitly assigns sixty-five to modulus nine."
+        },
+        "dependencies": "Mathlib supplies the real and natural number types, natural floor, finite interval and filter, total prime factor count, integer divisibility, and the casts and real order used in the comparison.",
+        "domains": "The universal binder uses real cutoffs. The interval and prime factor count use natural numbers, the filter uses divisibility in the integers, and the cardinality is compared in the reals.",
+        "evidence": {
+          "audit_sha256": "d07ad05010f8f7213df6a4d6b1f15b2a50517f6436faf72b4b2c341e7d359813",
+          "owner_pull_request": 2,
+          "proposal_sha256": "f67c339c7278fa871751ef911d6c6f5994999e0da6c746dff7e927e97e01ca13"
+        },
+        "nonvacuity": "Sixty-five satisfies the cutoff hypothesis. Twelve lies in the interval at sixty-five and has three prime factors with multiplicity, giving a difference of nine.",
+        "preparer": "site-publication-aa58e478204c8e32efb3c954c9aa9bbfb7dfef61",
+        "reviewer": "site-review-q6HYPxaicsIFEhhFzWCJGMLUNSSs6khv6cshfIpaqyc",
+        "source_sha256": "1f98539d3d34eb7a49a65aad4b6575539639e68d6f4377b62fea48f9147b01f3",
+        "target_digest": "8128fdefbca287363839af8aa954cb313b3fed7232b01ed226944664aed9422a"
+      },
       "source": {
         "authors": [
           "Zhi-Wei Sun"
@@ -34,7 +58,7 @@
         "revision": "aa58e478204c8e32efb3c954c9aa9bbfb7dfef61",
         "sha256": "1f98539d3d34eb7a49a65aad4b6575539639e68d6f4377b62fea48f9147b01f3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8128fdefbca287363839af8aa954cb313b3fed7232b01ed226944664aed9422a"
     }
   }

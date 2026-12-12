@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The bound includes sixty-five and also applies between integers. Only the finite index range uses the floor.",
+      "clause": "real-cutoff",
+      "conclusion": "Each such real cutoff must satisfy the strict comparison between the filtered count and one ninth of that same cutoff.",
+      "definitions": "The source threshold table assigns sixty-five to modulus nine, and the Lean numeral is explicitly real.",
+      "dependencies": "Mathlib supplies the real type and its inclusive order on the threshold and cutoff.",
+      "hypotheses": "The implication applies at every real cutoff at least sixty-five, with an inclusive lower bound and no upper bound.",
+      "nonvacuity": "The number sixty-five itself satisfies the premise, and the eligible real cutoffs extend without upper bound.",
+      "quantifiers": "Sun’s phrase for all cutoffs at or above the threshold is expressed by a universal binder over real numbers.",
+      "scope_and_credit": "The fixed threshold and universal scope come from Sun’s modulus-nine component on page eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An integer cutoff is included as an index at its own endpoint. For a fractional cutoff the last index is its floor.",
+      "clause": "positive-integer-range",
+      "conclusion": "The interval supplies every and only the indices in the source count before the congruence condition is imposed.",
+      "definitions": "The closed natural interval from one to the natural floor represents exactly the source counting domain.",
+      "dependencies": "Mathlib’s natural floor and finite closed interval give these inclusive endpoints and the corresponding membership test.",
+      "hypotheses": "The cutoff is positive under the threshold hypothesis, so the natural floor agrees with the ordinary floor.",
+      "nonvacuity": "The interval at cutoff sixty-five contains all natural numbers from one through sixty-five, including both endpoints.",
+      "quantifiers": "For every eligible cutoff, each positive integer at or below it is eligible for the filter.",
+      "scope_and_credit": "Sun’s count uses positive integer indices. The frozen manuscript writes this domain explicitly.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty factorization of one has total multiplicity zero. Repeated primes each contribute once per occurrence.",
+      "clause": "prime-factor-multiplicity",
+      "conclusion": "The total multiplicity is converted to an integer to become the subtrahend in the divisibility test.",
+      "definitions": "The function cardFactors gives the number of factors in the prime factorization counted with multiplicity.",
+      "dependencies": "Mathlib’s arithmetic function cardFactors counts the prime factors of a natural number with multiplicity.",
+      "hypotheses": "The closed interval supplies positive indices, and the binder annotation passes them as natural numbers to the counting function.",
+      "nonvacuity": "Twelve contains two factors equal to two and one equal to three, so its total multiplicity is three.",
+      "quantifiers": "The total prime factor count is evaluated separately on every natural index offered to the filter.",
+      "scope_and_credit": "Sun gives the uppercase omega definition on page one and distinguishes it from the count of distinct prime factors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is eligible for the interval, and its difference from its zero factor count is one, so it fails the divisibility test.",
+      "clause": "integer-divisibility",
+      "conclusion": "A candidate index is retained precisely when the difference is an integer multiple of nine.",
+      "definitions": "The divisor is the integer nine and the dividend is the integer difference of the index and its total prime factor count.",
+      "dependencies": "The Lean predicate uses integer casts on both input terms and the standard divisibility relation on the integers.",
+      "hypotheses": "The binder keeps the index natural for the prime factor count. The index and count are individually cast to integers before subtraction.",
+      "nonvacuity": "Twelve is eligible at the threshold and is retained since the integer difference between twelve and three is nine.",
+      "quantifiers": "At each real cutoff satisfying the threshold, the filter tests the same modulus-nine condition for every candidate index.",
+      "scope_and_credit": "Sun’s displayed count on page eight requires the modulus to divide the index minus its total prime factor count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Between adjacent integers the count stays constant and the right-hand cutoff in the manuscript formula varies. Equality fails the requested strict inequality.",
+      "clause": "strict-count-bound",
+      "conclusion": "The Lean strict less-than relation places the real cutoff divided by nine below the count, which is the strict excess asked by Sun.",
+      "definitions": "The size of the filtered finite interval, viewed as a real number, is the cardinality written in the source.",
+      "dependencies": "The finite set cardinality and its natural-to-real cast support comparison with ordinary real division by nine.",
+      "hypotheses": "The same cutoff determines the last candidate index and remains real in the comparison with the count.",
+      "nonvacuity": "At the admissible cutoff sixty-five the comparison is between a finite count and the positive real number sixty-five divided by nine.",
+      "quantifiers": "The strict excess is asserted for every real cutoff satisfying the inclusive threshold, with the modulus fixed at nine.",
+      "scope_and_credit": "The direction is the greater-than branch that explicitly lists modulus nine in Sun’s conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f67c339c7278fa871751ef911d6c6f5994999e0da6c746dff7e927e97e01ca13",
+  "repository": "lean4human/L4H-20261212-031332-E3EF-PrimeFactorCongruenceCountExceedsOneNinthAtModulusNine",
+  "reviewer_operation": "site-review-q6HYPxaicsIFEhhFzWCJGMLUNSSs6khv6cshfIpaqyc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The signed and weighted sums surrounding the conjecture give context. The separately specified modulus-nine assertion uses the multiplicity count defined on page one, a positive integer index no larger than the real cutoff, integer divisibility by nine, and a strict excess above one ninth of the cutoff for every real cutoff from sixty-five onward. These five obligations are each anchored in the frozen manuscript and the Lean target. The preceding eventual question, the separate branches for the other moduli, and the subsequent sign-change question have their own source scopes.",
+  "source_digest": "1f98539d3d34eb7a49a65aad4b6575539639e68d6f4377b62fea48f9147b01f3",
+  "target_id": "proposition"
+}
