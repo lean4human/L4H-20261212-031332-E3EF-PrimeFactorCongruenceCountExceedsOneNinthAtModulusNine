@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Does every real $x\\ge 65$ satisfy",
+      "id": "real-cutoff",
+      "lean_fragment": "∀ x : ℝ, (65 : ℝ) ≤ x →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "C_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,",
+      "id": "positive-integer-range",
+      "lean_fragment": "Finset.Icc (1 : ℕ) ⌊x⌋₊",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each positive integer $k$, let $\\Omega(k)$ be the number of its prime factors counted with multiplicity, with $\\Omega(1)=0$.",
+      "id": "prime-factor-multiplicity",
+      "lean_fragment": "(ArithmeticFunction.cardFactors k : ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "9\\mid(k-\\Omega(k))",
+      "id": "integer-divisibility",
+      "lean_fragment": "(9 : ℤ) ∣ (k : ℤ) - (ArithmeticFunction.cardFactors k : ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "C_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,\\ 9\\mid(k-\\Omega(k))\\}>\\frac{x}{9}.",
+      "id": "strict-count-bound",
+      "lean_fragment": "x / 9 < (matchingIntegers.card : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement fixes modulus nine, counts prime factors with multiplicity, and expresses the strict bound at every admissible real cutoff.",
+      "credit": "Zhi-Wei Sun posed this conjecture in On a Pair of Zeta Functions. The cited author version is from 2016.",
+      "motivation": "Sun’s computations led him to ask whether positive integers that agree modulo nine with their prime factor counts appear more often than one ninth of the cutoff from sixty-five onward.",
+      "statement": "Does every real $x\\ge 65$ satisfy\n$$\nC_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,\\ 9\\mid(k-\\Omega(k))\\}>\\frac{x}{9}.\n$$\nHere the count is over positive integers $k$.",
+      "title": "Sun’s conjecture on the prime-factor congruence count modulo nine"
+    },
+    "zh": {
+      "contribution": "形式化明确了模数九及截点的范围，按重数计算素因子个数，并保留原猜想对每个实数截点的严格下界。",
+      "credit": "孙智伟在《一对泽塔函数》中提出这项猜想。本条所引为二零一六年的作者预印本第十三版。",
+      "motivation": "孙智伟根据数值计算提出，对于从六十五起的每个实数截点，考察与自身素因子个数模九同余的正整数，其个数是否严格超过截点的九分之一。",
+      "statement": "对每个实数 $x\\ge 65$，下式是否成立？\n$$\nC_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,\\ 9\\mid(k-\\Omega(k))\\}>\\frac{x}{9}.\n$$\n其中计数变量 $k$ 遍历正整数。",
+      "title": "孙智伟关于模九素因子计数同余的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-031332-E3EF-PrimeFactorCongruenceCountExceedsOneNinthAtModulusNine",
+  "review_scope": {
+    "boundary_cases": "The cutoff begins inclusively at sixty-five and can be fractional. The index one is eligible for the interval, has total prime factor count zero and fails the divisibility condition.",
+    "correspondence": {
+      "conclusion": "The cardinality of the selected indices strictly exceeds one ninth of the real cutoff.",
+      "correspondence": "The finite interval models the positive integers up to the real cutoff. An integer divisibility filter selects its members and the real comparison uses the resulting cardinality.",
+      "definitions": "Pages one and two define the prime factor count with multiplicity. The manuscript spells out the positive-integer counting domain and the value zero at one.",
+      "hypotheses": "The modulus is fixed at nine and the real cutoff is at least sixty-five. The counted indices are positive integers no greater than that cutoff.",
+      "reviewer": "site-review-uhxkLtkQxTph4nkgR9u8Nd3L0z_Xe_0-vIkK3sh45Nk",
+      "scope": "The target is the separately specified modulus-nine component of Conjecture One dot Two, with its own threshold and strict inequality.",
+      "source_statement": "Page eight of Sun’s author version states a strict lower bound for all cutoffs at or above the listed threshold and gives sixty-five for modulus nine."
+    },
+    "dependencies": "The target imports Mathlib for natural floor, finite intervals, prime factors with multiplicity, integer divisibility and the final real order comparison.",
+    "domains": "The cutoff is real, the counted indices are positive naturals, and subtraction and divisibility in the filtering predicate are in the integers.",
+    "nonvacuity": "The cutoff sixty-five satisfies the hypothesis, and the index twelve satisfies the divisibility test for this cutoff and every larger one.",
+    "preparer": "site-publication-be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
+    "reviewer": "site-review-uhxkLtkQxTph4nkgR9u8Nd3L0z_Xe_0-vIkK3sh45Nk",
+    "source_sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3",
+    "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Page eight, Conjecture One dot Two, the greater-than branch specialized to modulus nine with threshold sixty-five. Page one defines the prime-factor count with multiplicity.",
+    "path": "README.md",
+    "prior_credit": "Sun proposed this bound based on numerical computations. The conjecture gives the threshold for modulus nine. Its statement gives no upper endpoint for the computations for modulus nine.",
+    "revision": "be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
+    "sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3"
+  },
+  "source_digest": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3",
+  "sources": {
+    "README.md": {
+      "sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ x : ℝ, (65 : ℝ) ≤ x →\n    let matchingIntegers := (Finset.Icc (1 : ℕ) ⌊x⌋₊).filter\n      (fun k => (9 : ℤ) ∣ (k : ℤ) - (ArithmeticFunction.cardFactors k : ℤ))\n    x / 9 < (matchingIntegers.card : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
+  },
+  "target_id": "proposition"
+}
