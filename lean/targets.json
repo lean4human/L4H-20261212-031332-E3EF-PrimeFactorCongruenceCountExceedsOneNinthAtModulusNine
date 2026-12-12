@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-031332-E3EF-PrimeFactorCongruenceCountExceedsOneNinthAtModulusNine",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does every real $x\\ge 65$ satisfy\n$$\nC_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,\\ 9\\mid(k-\\Omega(k))\\}>\\frac{x}{9}.\n$$\nHere the count is over positive integers $k$.",
+          "title": "Sun’s conjecture on the prime-factor congruence count modulo nine",
+          "value": "This case asks whether the count of integers matching their prime-factor counts modulo nine stays strictly above one ninth of the cutoff at every real cutoff from sixty-five onward."
+        },
+        "zh": {
+          "statement": "对每个实数 $x\\ge 65$，下式是否成立？\n$$\nC_9(x)=\\#\\{k\\in\\mathbb{Z}_{>0}\\mid k\\le x,\\ 9\\mid(k-\\Omega(k))\\}>\\frac{x}{9}.\n$$\n其中计数变量 $k$ 遍历正整数。",
+          "title": "孙智伟关于模九素因子计数同余的猜想",
+          "value": "这个特例检验从六十五起，整数与其按重数计的素因子个数模九同余的计数是否始终严格超过实数截点的九分之一。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Page eight, Conjecture One dot Two, the greater-than branch specialized to modulus nine with threshold sixty-five. Page one defines the prime-factor count with multiplicity.",
+        "path": "README.md",
+        "prior_credit": "Sun proposed this bound based on numerical computations. The conjecture gives the threshold for modulus nine. Its statement gives no upper endpoint for the computations for modulus nine.",
+        "revision": "be3ea13644f243d1ea4e367c5c0c3f67a67eeb55",
+        "sha256": "6cb470141c5f55bafc3d2a12717e85acd3a12101a8de5843fe981995f523c4d3"
+      },
+      "state": "preparing",
+      "target_digest": "ceb7284876c82d03a2652e7136259acf47c7a9c15fae9656c688b7c1b0a4dd08"
+    }
+  }
 }
